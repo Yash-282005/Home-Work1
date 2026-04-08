@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="Generator" content="EditPlus®">
+  <meta name="Author" content="">
+  <meta name="Keywords" content="">
+  <meta name="Description" content="">
+  <title>Document</title>
+ </head>
+ <header>
+ <center><img src="https://images-platform.99static.com/zudNWGHtYiWa-sqd5jqXyVt6wBE=/0x0:1773x1773/500x500/top/smart/99designs-contests-attachments/133/133463/attachment_133463156" width="200" height="200" border="0" alt=""></center>
+  </header>
+ <hr>
+ <center><h1>Registration</h1></center>
+ <body>
+ <form method="post" action="">
+	<table>
+ <tr>
+	<td>Name:-</td>
+	<td><input type="text" name=""></td>
+ </tr>
+ <tr>
+	<td>Email:-</td>
+	<td><input type="email" name=""></td>
+ </tr>
+ <tr>
+	<td>Phone:-</td>
+	<td><input type="tel" name=""></td>
+ </tr>
+ <tr>
+	<td>Addres:-</td>
+	<td><textarea name="" rows="" cols=""></textarea></td>
+ </tr>
+ <tr>
+	<td>UserName:-</td>
+	<td><input type="text" name=""></td>
+ </tr>
+ <tr>
+	<td>Passwoard:-</td>
+	<td><input type="password" name=""></td>
+ </tr>
+ <tr>
+	<td><input type="submit" name="Register"></td>
+	<td><input type="reset"></td>
+ </tr>
+ </table>
+  
+  </form>
+ </body>
+</html>

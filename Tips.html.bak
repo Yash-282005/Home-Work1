@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="Generator" content="EditPlus®">
+  <meta name="Author" content="">
+  <meta name="Keywords" content="">
+  <meta name="Description" content="">
+  <title>Document</title>
+ </head>
+ <header>
+ <center><img src="https://images-platform.99static.com/zudNWGHtYiWa-sqd5jqXyVt6wBE=/0x0:1773x1773/500x500/top/smart/99designs-contests-attachments/133/133463/attachment_133463156" width="200" height="200" border="0" alt=""></center>
+ <center><a href="Home.html">Home</a>|
+ <a href="Destination.html">Destination</a>|
+ <a href="TravalBlog.html">Travel blog</a>|
+ <a href="Registration.html"></a>
+ <a href="Login.html"></a>
+ <a href="contact.html">Contact Us</a>|
+ <a href="Tips.html">Travel Tips</a></center>
+ </header>
+ <hr>
+ <body>
+ <h2>List of Travel Tips</h2>
+ <ul>
+  <li>Plan your first night in detail so you can settle in easily after travel.</li>
+  <li>Photocopy and scan important documents like passport, license, visa, and vaccination records.</li>
+  <li>Buy adapters, SIM cards, and currency in advance to avoid hassle and extra cost.</li>
+  <li>Inform your bank and credit card providers about your travel plans.</li>
+  <li>Check international fees and charges for overseas transactions.</li>
+  <li>Contact your phone carrier to activate international services if needed.</li>
+  <li>Consider getting a local SIM card for better connectivity.</li>
+  <li>Carry a travel Wi-Fi hotspot if you need internet while working.</li>
+  <li>Pack a travel journal to record your experiences and memories.</li>
+  <li>Pack versatile clothes, preferably darker colors, for multiple uses.</li>
+  <li>Keep essentials like clothes and medication in your carry-on bag.</li>
+  <li>Carry a phrasebook for language support if needed.</li>
+  <li>Stay positive and enjoy your trip with a smile!</li>
+</ul>
+<hr>
+<h2><center>Contact Form</center></h2>
+<form method="post" action="">
+	<table>
+	<tr>
+		<td>Name:-</td>
+		<td><input type="text" name=""></td>
+	</tr>
+	<tr>
+		<td>Email:-</td>
+		<td><input type="email" name=""></td>
+	</tr>
+	<tr>
+		<td>Message:-</td>
+		<td><textarea name="" rows="" cols=""></textarea></td>
+	</tr>
+	</table>
+</form>
+ </body>
+ <hr>
+ <footer>
+ <center>&copy;All rights reserve to MoogoTrvals</center>
+ 
+ </footer>
+</html>
